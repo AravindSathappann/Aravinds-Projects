@@ -4,7 +4,8 @@ scikit-learn
 joblib
 python-dotenv
 flask
-requestslanggraph
+requests
+langgraph
 confluent-kafka
 confluent-kafka
 pyspark
